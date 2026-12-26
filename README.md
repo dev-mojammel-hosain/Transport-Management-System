@@ -2,6 +2,40 @@
 
 A comprehensive PHP and MySQL-based transport management system designed for educational institutions to streamline bus route management, student transport applications, and scheduling.
 
+## Screenshots
+
+### Public Portal
+<table>
+  <tr>
+    <td align="center"><img src="photos/landing-page.png" width="100%" alt="Landing Page" /><br /><sub><b>Landing Page</b></sub></td>
+    <td align="center"><img src="photos/login-page.png" width="100%" alt="Login Page" /><br /><sub><b>Login Page</b></sub></td>
+    <td align="center"><img src="photos/register-page.png" width="100%" alt="Register Page" /><br /><sub><b>Register Page</b></sub></td>
+  </tr>
+</table>
+
+### Admin Panel
+<table>
+  <tr>
+    <td align="center"><img src="photos/admin-dashboard.png" width="100%" alt="Admin Dashboard" /><br /><sub><b>Dashboard</b></sub></td>
+    <td align="center"><img src="photos/admin-routes.png" width="100%" alt="Route Management" /><br /><sub><b>Routes</b></sub></td>
+    <td align="center"><img src="photos/admin-buses.png" width="100%" alt="Bus Fleet" /><br /><sub><b>Buses</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="photos/admin-schedules.png" width="100%" alt="Bus Schedules" /><br /><sub><b>Schedules</b></sub></td>
+    <td align="center"><img src="photos/admin-students.png" width="100%" alt="Student List" /><br /><sub><b>Students</b></sub></td>
+    <td></td>
+  </tr>
+</table>
+
+### Student Portal
+<table>
+  <tr>
+    <td align="center"><img src="photos/student-dashboard.png" width="100%" alt="Student Dashboard" /><br /><sub><b>Dashboard</b></sub></td>
+    <td align="center"><img src="photos/student-transport.png" width="100%" alt="Apply for Transport" /><br /><sub><b>Transport Application</b></sub></td>
+    <td align="center"><img src="photos/student-profile.png" width="100%" alt="Student Profile" /><br /><sub><b>Profile</b></sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **User Management**: Separate roles for administrators and students
